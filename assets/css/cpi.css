@@ -1,0 +1,123 @@
+/* CPI Longevity theme: dark, neon green, sport. Layers on top of the shared site.css. */
+:root {
+  --black: #000;
+  --ink: #f4f7f1;
+  --body: #b8c2b3;
+  --muted: #8b9587;
+  --gold: #7bd13a;          /* accent (kept as --gold so the shared stylesheet picks it up) */
+  --gold-hi: #a6f06a;
+  --gold-lo: #5aa823;
+  --gold-text: #8be33f;     /* accent text on dark */
+  --gold-deep: #9be85a;
+  --cream: #0d130c;         /* raised panel */
+  --cream-2: #111a10;
+  --line: #1f2b1c;
+  --white: #050705;         /* page background */
+  --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .45);
+  --display: "Saira", system-ui, sans-serif;
+  color-scheme: dark;
+}
+body { background: var(--white); color: var(--body); }
+h1, h2, h3, h4 { color: var(--ink); }
+h1, h2 { font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: -.005em; line-height: 1.02; }
+h3, h4 { font-family: var(--display); font-weight: 700; }
+a { color: var(--gold-text); }
+
+/* accent second line of big headings: italic neon green */
+.hub-hero h1 span, .home-hero h1 span {
+  font-style: italic; color: var(--gold-text);
+  background: linear-gradient(180deg, #b3f57a, #6cc52b); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.eyebrow { color: var(--gold-text); }
+
+/* buttons */
+.btn-gold { color: #0a0f08; background: linear-gradient(180deg, var(--gold-hi) 0%, var(--gold) 55%, var(--gold-lo) 100%); box-shadow: 0 0 0 1px rgba(139, 227, 63, .25), 0 8px 26px rgba(123, 209, 58, .28); }
+.header-cta { box-shadow: 0 0 18px rgba(123, 209, 58, .3); }
+.btn-ghost { color: var(--ink); background: transparent; border: 1.5px solid var(--gold); }
+.btn-ghost:hover { background: rgba(123, 209, 58, .08); }
+
+/* header, category bar, mobile nav */
+.site-header { background: #000; border-bottom: 1px solid #142012; }
+.nav > a, .nav-drop { border-bottom-color: #142012; }
+.cat-bar { background: #070a06; border-top: 1px solid #142012; }
+.cat-bar a { border-color: #263a20; color: #e3ebdd; font-family: var(--display); letter-spacing: .02em; text-transform: uppercase; font-size: .78rem; }
+.cat-bar a[aria-current="page"] { background: linear-gradient(180deg, var(--gold-hi), var(--gold)); color: #0a0f08; }
+@media (min-width: 900px) { .cat-bar a { font-size: .82rem; } }
+
+/* product containers: photographed on black, blended into the dark page */
+.vial img { mix-blend-mode: lighten; }
+.vial-label { color: #0a1206; }
+.vial-vial .vial-label { left: 24.6%; width: 50.7%; top: 33.0%; height: 36.9%; }
+.vial-bottle .vial-label { left: 21.0%; width: 57.8%; top: 29.6%; height: 41.7%; }
+.vial-jar .vial-label { left: 17.2%; width: 65.6%; top: 56.9%; height: 18.3%; }
+.vial-jar .vial-label i { margin-top: 3%; }
+
+/* text that the base stylesheet sets dark */
+.hero-intro, .plan-save, .simple .lead, .legal, .hero-points, .checks li, .elig-note { color: var(--body); }
+.hero-points li, .checks li { color: #dbe3d5; }
+
+/* panels and cards */
+.notice, .pricing, .price-table, .card, .placeholder { background: var(--cream); border-color: var(--line); }
+.pricing-strengths { background: var(--line); }
+.pricing-strengths .plan { background: var(--cream); }
+.price-table th, .price-table td { border-top-color: var(--line); }
+.prod-card, .tile, .formula { background: linear-gradient(160deg, #0f160e, #080c07); border-color: #1c2919; }
+.prod-card:hover, .tile:hover { border-color: #2f4a26; }
+.why-card { background: linear-gradient(120deg, #0d130c 0%, #070a06 100%); border-color: var(--line); }
+.faq { background: #0a0f09; border-color: #1a2517; }
+.faq summary { color: var(--ink); }
+.cat-jump a { background: #0a0f09; border-color: #22331d; color: var(--ink); }
+.cat-jump span { color: #0a0f08; }
+.cat-head { border-bottom-color: var(--gold); }
+.step-num { color: #0a0f08; }
+
+/* safety information */
+.isi-card { background: #0a0f09; border-color: var(--line); }
+.isi-body, .isi-tray-body { color: #c9d2c4; }
+.boxed { background: #050705; border-color: #c9d2c4; }
+.isi-tray { background: #080c07; border-top-color: var(--gold); box-shadow: 0 -8px 24px rgba(0, 0, 0, .6); }
+.isi-tray-toggle { color: var(--ink); }
+.isi-tray-toggle em { color: var(--body); }
+
+/* closing banner: green light waves */
+.cta-band { background: radial-gradient(ellipse at 50% 120%, #0f2a06 0%, #000 60%); }
+.waves { filter: hue-rotate(52deg) saturate(1.3); }
+
+/* footer */
+.site-footer { background: #000; border-top: 1px solid #142012; color: #a9b3a4; }
+.site-footer a { color: #d3dccd; }
+.footer-legal { border-top-color: #142012; color: #87917f; }
+
+/* home hero photo glow */
+.home-hero-img img { box-shadow: 0 0 0 1px #1c2919, 0 20px 60px rgba(123, 209, 58, .12); }
+.notice { color: var(--body); }
+/* Nasal spray: a slim bottle, so the label is narrower and sits low on the body. */
+.vial-nasal .vial-label { left: 34%; width: 32%; top: 58%; height: 31%; }
+.vial-nasal .vial-label b { font-size: 6cqw; }
+.vial-nasal .vial-label span { font-size: 4.5cqw; }
+.vial-nasal .vial-label i { font-size: 3.4cqw; margin-top: 8%; }
+/* Troche tub: a wide label across the front. */
+.vial-troche .vial-label { left: 21%; width: 58%; top: 43.5%; height: 23%; }
+.vial-troche .vial-label i { margin-top: 4%; }
+/* Patch carton: text sits in the clear top band of the label, above the pouch. */
+.vial-patch .vial-label { left: 30.5%; width: 34.4%; top: 33%; height: 13.6%; }
+.vial-patch .vial-label b { font-size: 6cqw; }
+.vial-patch .vial-label span { font-size: 4.6cqw; }
+.vial-patch .vial-label i { font-size: 3.4cqw; margin-top: 3%; }
+/* Pen: a narrow band on the barrel, so the name runs along the pen. */
+.vial-pen .vial-label { left: 44.2%; width: 11.5%; top: 46.5%; height: 25%; writing-mode: vertical-rl; transform: rotate(180deg); }
+.vial-pen .vial-label b { font-size: 4.4cqw; }
+.vial-pen .vial-label span { font-size: 3.6cqw; }
+.vial-pen .vial-label i { display: none; }
+/* Homepage story: CPI Stem Cells founders. */
+.story { padding-top: 8px; }
+.story-card { display: grid; gap: 28px; padding: 28px 20px; background: linear-gradient(120deg, #0d130c 0%, #070a06 100%); border: 1px solid var(--line); border-radius: var(--radius); }
+.story-copy h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); margin-bottom: 14px; }
+.story-copy p:not(.eyebrow) { color: #c9d1c4; margin: 0 0 12px; max-width: 58ch; }
+.story-side .checks { padding: 0; margin: 0; }
+.story-logo { margin: 22px 0 0; padding-top: 20px; border-top: 1px solid var(--line); }
+.story-logo img { width: min(240px, 70%); height: auto; display: block; }
+.story-logo figcaption { margin-top: 10px; font-size: .82rem; color: #8f9a8a; }
+@media (min-width: 860px) {
+  .story-card { grid-template-columns: 1.1fr 1fr; align-items: center; gap: 48px; padding: 48px; }
+}
