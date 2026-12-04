@@ -130,3 +130,8 @@ a { color: var(--gold-text); }
 
 /* Per-formula intake button (links straight to the product in the Bask flow) */
 .formula .formula-cta { margin-top: 14px; align-self: flex-start; }
+/* Linked contents list on HTML policies; section ids clear the sticky header. */
+.legal .toc-item { margin: 0 0 6px; }
+.legal .toc-item a { color: #8be33f; text-decoration: none; }
+.legal .toc-item a:hover { text-decoration: underline; }
+.legal [id] { scroll-margin-top: 150px; }
