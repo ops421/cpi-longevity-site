@@ -125,7 +125,7 @@ a { color: var(--gold-text); }
 .announce { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 7px 16px; background: #8be33f; color: #050705; font-size: .86rem; text-align: center; }
 .announce .ico { width: 17px; height: 17px; flex: none; }
 .announce strong { font-weight: 700; }
-.ship-note { display: flex; align-items: center; gap: 7px; margin: 8px 0 0; font-weight: 600; color: #8be33f; font-size: .92rem; }
+.ship-note { display: flex; align-items: center; gap: 7px; margin: 8px 0 0; font-weight: 700; color: #8be33f; font-size: .92rem; }
 .ship-note .ico { width: 18px; height: 18px; flex: none; }
 
 /* Per-formula intake button (links straight to the product in the Bask flow) */
