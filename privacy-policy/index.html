@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="../assets/css/cpi.css">
 <script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,10 +39,16 @@
       <a href="../faq/">FAQ</a>
       <a href="https://my.cpilongevity.com">Patient Login</a>
     </nav>
+    <button class="search-btn" type="button" aria-label="Search the site" aria-expanded="false" aria-controls="site-search"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
     <a class="btn btn-gold btn-sm header-cta" href="../get-started/">Get Started<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="ico i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="ico i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   </div>
   <nav class="cat-bar" aria-label="Treatments"><div class="wrap cat-bar-row"><a href="../weight-management/">Weight Loss</a><a href="../mens-health/">Testosterone</a><a href="../peptides/">Peptides</a><a href="../sexual-health/">Sexual Health</a><a href="../wellness/">Longevity</a><a href="../womens-health/">Women's Hormones</a><a href="../skin-hair/">Skin & Hair</a></div></nav>
+  <div class="site-search" id="site-search" role="search" hidden><div class="wrap">
+    <label class="sr-only" for="site-search-input">Search the site</label>
+    <input id="site-search-input" type="search" placeholder="Search treatments, questions and pages" autocomplete="off">
+    <ul class="site-search-results" aria-live="polite"></ul>
+  </div></div>
 </header>
 <main id="main">
 
