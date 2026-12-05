@@ -188,3 +188,9 @@ a { color: var(--gold-text); }
 .site-search-results .btn-gold { color: #050705; flex: none; }
 .site-search-results li.none { color: #c9d1c4; }
 @media (max-width: 560px) { .site-search-results li { flex-direction: column; align-items: flex-start; } }
+
+/* State availability: amber box next to the Start button and on limited formulas */
+.state-alert { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 16px; padding: 11px 14px; border: 1px solid #c98a1a; border-left-width: 4px; border-radius: 8px; background: rgba(240, 170, 40, .09); color: #f6dca6; font-size: .92rem; line-height: 1.45; font-style: normal; }
+.state-alert .ico { width: 18px; height: 18px; flex: none; margin-top: 2px; color: #f0aa28; }
+.state-alert strong { color: #ffd37a; }
+.formula .state-alert { margin: 10px 0 12px; font-size: .88rem; }
