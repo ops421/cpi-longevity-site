@@ -194,3 +194,14 @@ a { color: var(--gold-text); }
 .state-alert .ico { width: 18px; height: 18px; flex: none; margin-top: 2px; color: #f0aa28; }
 .state-alert strong { color: #ffd37a; }
 .formula .state-alert { margin: 10px 0 12px; font-size: .88rem; }
+
+/* Split products: formula line in the hero, link back to the comparison page, and card links on it. */
+.hero-ing { font-size: .95rem; color: var(--gold-deep); margin: .2em 0 1em; max-width: 36em; }
+.hero-ing strong { color: #fff; }
+.family-note { margin: 14px 0 0; font-size: .92rem; text-align: center; }
+.family-note a, .formula-more { display: inline-flex; align-items: center; gap: .35em; font-weight: 600; text-decoration: none; }
+.family-note svg, .formula-more svg { width: 1em; height: 1em; }
+@media (min-width: 600px) { .family-note { text-align: left; padding-left: 28px; } }
+.formula h3 a { color: inherit; text-decoration: none; }
+.formula h3 a:hover { color: var(--gold-text); }
+.formula-more { margin: 10px 0 0 14px; font-size: .9rem; }
