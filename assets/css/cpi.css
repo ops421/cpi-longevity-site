@@ -205,3 +205,6 @@ a { color: var(--gold-text); }
 .formula h3 a { color: inherit; text-decoration: none; }
 .formula h3 a:hover { color: var(--gold-text); }
 .formula-more { margin: 10px 0 0 14px; font-size: .9rem; }
+/* Nicknames ("aka") under the product title and on comparison cards. */
+.aka { margin: -.2em 0 .5em; font: italic 600 1rem/1.4 var(--display); color: #fff; opacity: .85; }
+.formula-aka { margin: -.1em 0 .35em; font-size: .85rem; font-style: italic; color: var(--body); }
