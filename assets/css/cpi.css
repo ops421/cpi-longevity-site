@@ -208,3 +208,7 @@ a { color: var(--gold-text); }
 /* Nicknames ("aka") under the product title and on comparison cards. */
 .aka { margin: -.2em 0 .5em; font: italic 600 1rem/1.4 var(--display); color: #fff; opacity: .85; }
 .formula-aka { margin: -.1em 0 .35em; font-size: .85rem; font-style: italic; color: var(--body); }
+.formula-long { display: block; margin-top: 8px; font-size: .9rem; color: var(--body); }
+.formula-long strong { font: inherit; font-weight: 700; color: var(--ink); margin: 0; letter-spacing: 0; }
+.plan-long .plan-term { color: var(--gold-deep); }
+@media (max-width: 599px) { .pricing-strengths.n3 .plan:first-child { grid-column: 1 / -1; } }
