@@ -212,3 +212,8 @@ a { color: var(--gold-text); }
 .formula-long strong { font: inherit; font-weight: 700; color: var(--ink); margin: 0; letter-spacing: 0; }
 .plan-long .plan-term { color: var(--gold-deep); }
 @media (max-width: 599px) { .pricing-strengths.n3 .plan:first-child { grid-column: 1 / -1; } }
+
+/* HealthProtect verification seal (iframe sizes itself; collapses to nothing if unverified) */
+.hp-seal { margin-top: 18px; line-height: 0; }
+.cta-inner .hp-seal { display: flex; justify-content: center; margin-top: 28px; }
+.legal .hp-seal, .simple .hp-seal { margin-top: 28px; }
